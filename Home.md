@@ -1,7 +1,7 @@
 ```
 Author: Giallored
-Branch: homework_2
-Commit: 02408f5f8eb8c6f26a2cf5888db02b194d0ac2f6
+Branch: homework_3
+Commit: 9bb60dc25766908a58f3944eb91cd71f16de4564
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -12,6 +12,9 @@ Commit: 02408f5f8eb8c6f26a2cf5888db02b194d0ac2f6
 |  |  | Output is correct | ✅ |
 | Homework 2 | Fortune teller | Build binary | ✅ |
 |  |  | Fortune telling checks out for you in spring | ❌ |
+| Homework 3 | Guessing game | Build binary | ✅ |
+|  |  | Guess 1 out of 1 numbers | ✅ |
+|  |  | Guess after some searching | ✅ |
 
 # Encountered errors
 
@@ -31,7 +34,7 @@ echo You spring fearless clever | ./fortune_teller
 
 +++ Expected output
 
-@@ -1,6 +1,9 @@
+@@ -1,8 +1,9 @@
 
  Welcome to the fortune teller program!
 -Please enter your name: 
@@ -43,8 +46,8 @@ echo You spring fearless clever | ./fortune_teller
 +(pick from 'spring', 'summer', 'autumn', 'winter')
 +Please enter an adjective:
 +Please enter another adjective:
-+
-+Here is your description:
+ 
+ Here is your description:
  You, the clever STL guru that eats UB for breakfast
 
 ```
@@ -56,6 +59,8 @@ Please enter your name:
 Please enter the time of year when you were born:(pick from 'spring', 'summer', 'autumn', 'winter'): 
 Please enter an adjective: 
 Please enter another adjective: 
+
+Here is your description:
 You, the clever STL guru that eats UB for breakfast
 
 ```
